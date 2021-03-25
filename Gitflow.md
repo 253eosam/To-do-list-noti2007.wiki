@@ -11,6 +11,7 @@
 - develop 브랜치는 Backend, Frontend, DevOps 공용으로 사용.
 - develop 브랜치 PR없이 푸시 바로 진행 가능.
 ### feature
+- Master에서 분기점 생성
 - feature, hotfix 브랜치 생성시 - `feature/todonoti-[frontend/backend/devops]-(issue number)` 로 생성
 ### release
 - release 브랜치는 Backend, Frontend, DevOps 공용으로 사용.
